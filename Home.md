@@ -1,2 +1,19 @@
 # Lilliepy-dir-router
 a router that uses folders and files to create routes for reactpy files (is used in the lilliepy framework)
+
+## Guide:
+- [Initiate Lilliepy-dir-router](https://github.com/websitedeb/lilliepy-dir-router/wiki/init-lilliepy%E2%80%90dir%E2%80%90router)
+### Files 
+- [Regular Files (.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Regular-Files-(.x.py))
+- [Root Files (+root.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Root-Files-(-root.x.py))
+- [Layout File (+layout.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Layout-Files-(--layout.x.py-))
+- [Not Found File (+not_found.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Not-Found-Files-(--not_found.x.py-))
+- [Error Files (+error.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Error-Files-(--error.x.py-))
+- [Slug Files (+[...].x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Slug-Files-(-%5B%5D.x.py-))
+- [Query Files (+{...}.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Query-Files-(-%7B%7D.x.py))
+- [Protected Files (+<...>.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Protected-Files-(----.x.py-))
+- [Server Component Files (.server.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Server-Components-(.server.x.py))
+- [API Route Files (.api.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/API-Routes-(.api.x.py))
+### Directories
+- [Silent Directories ( /(...) )](https://github.com/websitedeb/lilliepy-dir-router/wiki/Silent-Directories-(--(...)--))
+- [Public Directory ( /+public )](https://github.com/websitedeb/lilliepy-dir-router/wiki/Public-Directory-(---public--))
