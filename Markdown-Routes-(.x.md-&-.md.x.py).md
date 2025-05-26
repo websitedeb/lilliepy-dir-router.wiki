@@ -17,4 +17,4 @@ rule(s):
 - SHOULD BE RIGHT NEXT TO THE .X.MD UNLESS THE .X.MD IS IN A +MARKDOWN FOLDER
 
 ## +markdown directory
-go to (+markdown documentation)[]
+go to [+markdown documentation]()
