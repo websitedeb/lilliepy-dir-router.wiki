@@ -14,6 +14,8 @@ a router that uses folders and files to create routes for reactpy files (is used
 - [Protected Files (+<...>.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Protected-Files-(----.x.py-))
 - [Server Component Files (.server.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Server-Components-(.server.x.py))
 - [API Route Files (.api.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/API-Routes-(.api.x.py))
+- [Markdown Route Files (.x.md & .md.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Markdown-Routes-(.x.md-&-.md.x.py))
 ### Directories
 - [Silent Directories ( /(...) )](https://github.com/websitedeb/lilliepy-dir-router/wiki/Silent-Directories-(--(...)--))
 - [Public Directory ( /+public )](https://github.com/websitedeb/lilliepy-dir-router/wiki/Public-Directory-(---public--))
+- [Markdown Directories ( /+markdown )](https://github.com/websitedeb/lilliepy-dir-router/wiki/Markdown-Directories)
