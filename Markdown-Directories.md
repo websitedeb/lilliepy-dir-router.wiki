@@ -1,4 +1,4 @@
-# +Markdown Directory
+# +Markdown Directories
 use this for grouping your .x.md files
 
 ## How to use
