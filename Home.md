@@ -9,6 +9,7 @@ a router that uses folders and files to create routes for reactpy files (is used
 - [Layout File (+layout.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Layout-Files-(--layout.x.py-))
 - [Not Found File (+not_found.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Not-Found-Files-(--not_found.x.py-))
 - [Error Files (+error.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Error-Files-(--error.x.py-))
+- [Parallel Route Files (+@....x.py & use_parallel())](https://github.com/websitedeb/lilliepy-dir-router/wiki/Parallel-Routes-(--@...x.py-&-use_parallel()-function-))
 - [Slug Files (+[...].x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Slug-Files-(-%5B%5D.x.py-))
 - [Query Files (+{...}.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Query-Files-(-%7B%7D.x.py))
 - [Protected Files (+<...>.x.py)](https://github.com/websitedeb/lilliepy-dir-router/wiki/Protected-Files-(----.x.py-))
