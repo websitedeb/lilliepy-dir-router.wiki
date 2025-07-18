@@ -20,3 +20,4 @@ a router that uses folders and files to create routes for reactpy files (is used
 - [Silent Directories ( /(...) )](https://github.com/websitedeb/lilliepy-dir-router/wiki/Silent-Directories-(--(...)--))
 - [Public Directory ( /+public )](https://github.com/websitedeb/lilliepy-dir-router/wiki/Public-Directory-(---public--))
 - [Markdown Directories ( /+markdown )](https://github.com/websitedeb/lilliepy-dir-router/wiki/Markdown-Directories)
+- [Private Directory ( /+_[...] )](https://github.com/websitedeb/lilliepy-dir-router/wiki/Private-Directory-(--_%5B...%5D-))
