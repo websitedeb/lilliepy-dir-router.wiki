@@ -1,4 +1,4 @@
-# Protected Files (+<>.x.py)
+# Protected Files (+<...>.x.py)
 
 Use these to keep URLs protected without proper cookie authentication
 
